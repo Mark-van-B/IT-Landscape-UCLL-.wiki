@@ -22,8 +22,9 @@ Het resultaat is een virtuele machine, een computer _in_ jouw computer, met zijn
 
 Het nadeel van zulke virtuele machines is dat ze erg intensief zijn, want er wordt een volledige computer gesimuleerd in een computer die zichzelf ook nog draaiend moet zien te houden.
 
-Daarom heeft met een veel lichtere en snellere versie ontwikkeld, genaamd **"containers"**, waarbij enkel de nodige details van een werkende virtuele omgeving inbegrepen zitten in het pakket, en er veel meer gebruik wordt gemaakt van de computer van de gebruiker om de last te verlichten.
+Daarom heeft met een veel lichtere en snellere versie ontwikkeld, genaamd **"containers"**, waarbij enkel de nodige details van een werkende virtuele omgeving inbegrepen zitten in het pakket, en er veel meer gebruik wordt gemaakt van de computer van de gebruiker.
 
-## Docker
+## Distributie
 
-Docker is een platform dat zich focust op het verspreiden van deze software-containers.
+Hier komen wij uiteindelijk bij Docker terecht. Het is een online platform voor de distributie van software-containers. Iedereen met toestemming kan hun eigen containers downloaden en installeren, en zo aan de slag gaan met software die even goed (of slecht) op elke computer werkt. 
+
