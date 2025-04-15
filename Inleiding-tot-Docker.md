@@ -1,7 +1,7 @@
 
 # Wat is Docker?
 
-## "Hoezo problemen? Het werkt op _mijn_ computer..."
+## "Het werkt op _mijn_ computer..."
 
 Elke computer, van elk formaat, is uniek. Hierdoor is de werking van software ook uniek, en is er altijd een kleine kans dat er zich unieke problemen voordoen bij een individu, die eerder de schuld zal krijgen dan hulp te vinden om het op te lossen. 
 
