@@ -1,15 +1,26 @@
+# Inleiding tot Docker
+
 ## Wat is Docker?
 
-Docker is een online platform voor het verdelen van software zodat anderen er gebruik van kunnen maken, waar ze ook zijn.
+### "Hoezo problemen? Het werkt op _mijn_ computer..."
 
-### Wat maakt Docker speciaal?
+Elke computer, van elk formaat, is uniek. Hierdoor is de werking van software ook uniek, en is er altijd een kleine kans dat er zich unieke problemen voordoen bij een individu, die eerder de schuld zal krijgen dan hulp te vinden om het op te lossen. 
 
-Het bundelt de applicaties in zogenaamde _"containers"_, die erg licht van gewicht zijn. 
+### Virtualisatie
 
-Dit wordt bereikt door het nabootsen van een soort virtuele mini-computer, 
-waardoor de containers volledig zelfvoorzienend kunnen werken, en zich weinig moeten aantrekken van de rest van ons systeem. 
+De oplossing? Virtualisatie. Als software werkt op mijn systeem, in mijn eigen digitale omgeving, dan werkt de software overal als ik mijn digitale omgeving mee geef in het pakket.
 
-Desondanks kunnen ze communiceren met onze computer en onderling met andere containers, 
-wat het erg interessant maakt om complexe _"clusters"_ van zulke containers op te bouwen en aan te bieden.
+Het resultaat is een virtuele machine, een computer _in_ jouw computer, met zijn eigen besturingssysteem en drivers en instellingen en noem maar op, waarin de software even goed zal werken als bij de ontwikkelaar.
 
+### Optimalisatie
+
+Het nadeel van zulke virtuele machines is dat ze erg intensief zijn, want er wordt een volledige computer gesimuleerd in een computer die zichzelf ook nog draaiend moet zien te houden.
+
+Daarom heeft met een veel lichtere en snellere versie ontwikkeld, genaamd **"containers"**, waarbij enkel de nodige details van een werkende virtuele omgeving inbegrepen zitten in het pakket, en er veel meer gebruik wordt gemaakt van de computer van de gebruiker.
+
+Deze containers zijn nog steeds geïsoleerd, maar kunnen desondanks nog steeds communiceren met elkaar, waardoor er gemakkelijk met heel veel mensen samen gewerkt kan worden aan één project. 
+
+## Distributie
+
+Hier komen wij uiteindelijk bij Docker terecht. Kortom: het is een online platform voor de distributie van software-containers. Iedereen met toestemming kan hun eigen containers downloaden en installeren, en zo aan de slag gaan met software die hetzelfde zal werken voor iedereen. 
 
