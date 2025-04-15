@@ -4,7 +4,7 @@
 * Dockerfile
 * Docker Compose 
 
-#Inleiding tot Docker
+# Inleiding tot Docker
 
 ## Wat is Docker?
 
