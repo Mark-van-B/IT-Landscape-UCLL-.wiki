@@ -10,7 +10,7 @@
 
 ### "Hoezo? Het werkt op _mijn_ computer..."
 
-Elke computer, van elk formaat, is uniek. Hierdoor is de werking van software ook uniek, en is er altijd een kleine kans dat het net op jouw computer niet werkt zoals het moet. Als iemand met zo'n probleem uitreikt naar het internet voor antwoorden, krijgen ze al snel te horen dat het "werkt op onze computers", en dat het dus waarschijnlijk gewoon de schuld is van de gebruiker. 
+Elke computer, van elk formaat, is uniek. Hierdoor is de werking van software ook uniek, en is er altijd een kleine kans dat er zich unieke problemen voordoen. 
 
 ### Virtualisatie
 
@@ -20,13 +20,14 @@ Het resultaat is een virtuele machine, een computer _in_ jouw computer, met zijn
 
 ### Optimalisatie
 
-Het nadeel hiervan is dat het erg intensief kan zijn voor onze computers omdat het veel rekenkracht vereist, en het lang kan duren voordat de virtuele computer is opgestart.
+Het nadeel van zulke virtuele machines is dat ze erg intensief zijn, want er wordt een volledige computer gesimuleerd in een computer die zichzelf ook nog draaiend moet zien te houden.
 
-Om dit op te lossen, is er het concept van "containers" ontwikkeld. Hetzelfde idee: de omgeving waarin een programma werkt meegeven in het pakket, maar i.p.v. een volledig besturingssysteem enz. mee te geven, blijft het bij het minimum.
-
-Het gevolg is een veel snellere en lichtere oplossing, waardoor iedereen tegelijkertijd de software van iemand anders kan gebruiken.
+Daarom heeft met een veel lichtere en snellere versie ontwikkeld, genaamd **"containers"**, waarbij enkel de nodige details van een werkende virtuele omgeving inbegrepen zitten in het pakket, en er veel meer gebruik wordt gemaakt van de computer van de gebruiker. 
 
 ## Docker
+
+
+
 
 
 
