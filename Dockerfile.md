@@ -4,7 +4,7 @@ It is a simple text file, but without a file extension like ".txt" or "docx". In
 
 ![image](https://github.com/user-attachments/assets/7079753b-4e4d-4c58-8904-542fea2bb2b3)
 
-This example is from a simple webapp, which uses Node Package Manager (npm), a tool that allows us to use code that others provided to easily develop our own apps. 
+This example is from a simple webapp, which uses Node Package Manager (npm), a tool that allows us to use code that others graciously provided to easily develop our own apps. 
 
 
 ## Where is Dockerfile?
