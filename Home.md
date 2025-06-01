@@ -4,7 +4,7 @@ Both underneath, as on the right side of your screen, will you find links to the
 
 
 * [Introduction to Docker](https://github.com/Mark-van-B/IT-Landscape-UCLL-/wiki/Inleiding-tot-Docker)
-* Installation
+* [Installating Docker](https://github.com/Mark-van-B/IT-Landscape-UCLL-/wiki/Installing-Docker)
 * Basic commands
 * "Dockerfile"
 * "Docker Compose"
