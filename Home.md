@@ -1,10 +1,11 @@
-Welkom bij de Docker Wiki!
+Welcome to the Docker Wiki!
 
-Zowel hieronder als aan de rechterkant van uw scherm, zal u een navigatiemenu vinden met alle informatie om zelf aan de slag te gaan met Docker.
+Both underneath, as on the right side of your screen, will you find links to the various pages.
 
 
-* [Inleiding tot Docker](https://github.com/Mark-van-B/IT-Landscape-UCLL-/wiki/Inleiding-tot-Docker)
-* Installatie
-* Basiscommando's
-* Dockerfile
-* Docker Compose 
+* [Introduction to Docker](https://github.com/Mark-van-B/IT-Landscape-UCLL-/wiki/Inleiding-tot-Docker)
+* Installation
+* Basic commands
+* "Dockerfile"
+* "Docker Compose"
+* Working container examples 
