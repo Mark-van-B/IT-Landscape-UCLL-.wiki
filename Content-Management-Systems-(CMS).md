@@ -7,6 +7,7 @@ In this example, I am going to use WordPress, simply because it's one of the mos
 ## Installation
 ### Step 1: create an empty Wordpress container.
 * Open Docker Desktop, and click on `>_ Terminal` at the bottom of the window.
+
 ![Screenshot 2025-05-31 110255](https://github.com/user-attachments/assets/01f9c9b9-2bd0-4a67-b8be-d139c9c0e19d)
 
 * In it: write `docker run --name <custom_name> -p <local_port you'd want to use, 8080:80 is fine> -d wordpress`
@@ -18,6 +19,14 @@ In this example, I am going to use WordPress, simply because it's one of the mos
 
 ![Screenshot 2025-05-31 110538](https://github.com/user-attachments/assets/9448be26-9473-49ce-a2b9-f9e9534567e5)
 
-* Click the little "Play" icon next to it, 
+* From here, you could already go to [localhost:8080](localhost:8080) and continue from there, but it'll quickly ask you for database details, so...
+* Next step: include a database.
+  1. Open File Explorer, create a new folder somewhere, enter it, and rightclick -> New -> Text Document.
+  2. Make sure that you can see the file extensions, here's where they hid the option in Windows 11:
+
+![image](https://github.com/user-attachments/assets/54dbea40-5a92-45c0-9e01-946757d53938)
+
+  3. Rename "New Text Document.txt" to "compose.yaml" (see 
+
    
 
