@@ -6,7 +6,7 @@ It is a tool, used for defining and running multi-container applications.
 
 Already done! It comes included in Docker Desktop, so only Linux environments need to go through extra hoops.
 
-## How it works.
+## How it works
 
 All it needs is a YAML file, basically a sort of text file with a special layout, named `compose.yaml`, and placed within the directory you're working from.
 
