@@ -4,6 +4,7 @@
 
 First we need to make sure we have the software installed to make virtualisation happen. Docker works with two options, we are going to use WSL 
    (Windows Subsystem for Linux).
+
      1. Hold the Windows key down and press R.
      2. In the "Run" window that appears, type `cmd` and press enter.
      3. Inside the terminal that appears, type `wsl` and press enter.
@@ -14,6 +15,7 @@ First we need to make sure we have the software installed to make virtualisation
 ## Installation
 
 Downloading the Docker Desktop installer
+
      1. First, check the Operating System and whether your PC's processor is of the "x64" or "ARM" variant.
      2. Hold the Window key down and press R. Then type `msinfo32` and press enter. If "System Type" doesn't mention "ARM", then it's "x64".
 
