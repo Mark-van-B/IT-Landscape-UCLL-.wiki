@@ -12,7 +12,7 @@ Both underneath, as on the right side of your screen, will you find links to the
 Working Image examples:
 
 * Content Management Systems (CMS)
-* Databases (mongoDB in this case)
+* [Databases](https://github.com/Mark-van-B/IT-Landscape-UCLL-/wiki/6.2.-Database) (mongoDB in this case)
 * CI/CD (Continuous Integration / Continuous Delivery)
 
  
