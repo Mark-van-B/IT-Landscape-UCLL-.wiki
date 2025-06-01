@@ -13,6 +13,6 @@ Working Image examples:
 
 * Content Management Systems (CMS)
 * [Databases](https://github.com/Mark-van-B/IT-Landscape-UCLL-/wiki/6.2.-Database) (mongoDB in this case)
-* CI/CD (Continuous Integration / Continuous Delivery)
+* [CI/CD (Continuous Integration / Continuous Delivery)](https://github.com/Mark-van-B/IT-Landscape-UCLL-/wiki/6.3.-CI-CD-Pipeline)
 
  
