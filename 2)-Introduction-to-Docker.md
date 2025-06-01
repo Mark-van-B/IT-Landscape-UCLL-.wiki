@@ -15,10 +15,13 @@ The result is a virtual machine, a computer _within_ your computer, with its own
 
 The downside of such virtual machines is that they require a lot of computing power, given that an entire virtual PC is being emulated, within a PC that itself also needs to keep running.
 
-Because of this, a lighter and faster solution has been developed: **"containers*"", in which only the essential details are included. This results in a middle ground where much less needs to be emulated. 
+Because of this, a lighter and faster solution has been developed: **"Containers*"", in which only the essential details are being virtualised. This results in a middle ground where much less needs to be emulated. 
 
-These containers are also somewhat isolated from the user's computer as a whole, but they can easily communicate with other containers, allowing for many people working on the same project, all through their own containerised images of the software.
+* Step 1: Create an image of the software you want to distribute.
+* Step 2: Create a container for the Image to run in.
+
+These containers are somewhat isolated from the user's computer as a whole, but they can easily communicate with other containers, allowing for many people working on the same project, all through their own containerised images of the software.
 
 ## Distribution
 
-This brings us to Docker: an onlie platform for the distribution of these containers. Everyone with the proper credentials can download and install their own container, and get to work with software which will be identical to every other container from the same source.
+This brings us to Docker: an onlie platform for the distribution of these Images. Everyone with the proper credentials can download and install their own container with your Image, and get to work with software which will be identical to every other user.
