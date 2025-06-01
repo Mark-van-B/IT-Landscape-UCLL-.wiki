@@ -1,6 +1,6 @@
 Welcome to the Docker Wiki!
 
-Both underneath, as on the right side of your screen, will you find links to the various pages.
+Both underneath, as on the right side of your screen, will you find links to the various pages. The numbering is purely to stop GitHub from putting my links in alphabetical order.
 
 
 * [Introduction to Docker](https://github.com/Mark-van-B/IT-Landscape-UCLL-/wiki/Inleiding-tot-Docker)
