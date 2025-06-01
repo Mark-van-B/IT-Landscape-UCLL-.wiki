@@ -2,7 +2,8 @@
 
 ## Preparations
 
-1. First we need to make sure we have the software installed to make virtualisation happen. Docker works with two options, we are going to use WSL.
+1. First we need to make sure we have the software installed to make virtualisation happen. Docker works with two options, we are going to use WSL 
+   (Windows Subsystem for Linux).
      * Hold the Windows key down and press R.
      * In the "Run" window that appears, type `cmd` and press enter.
      * Inside the terminal that appears, type `wsl` and press enter.
