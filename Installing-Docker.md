@@ -1,8 +1,7 @@
 # Step-by-step guide on installing Docker Desktop (Microsoft Windows)
 
-## Preparations
 
-First we need to make sure we have the software installed to make virtualisation happen. Docker works with two options, we are going to use WSL 
+1. First we need to make sure we have the software installed to make virtualisation happen. Docker works with two options, we are going to use WSL 
    (Windows Subsystem for Linux).
 
      * Hold the Windows key down and press R.
@@ -12,9 +11,7 @@ First we need to make sure we have the software installed to make virtualisation
      * To double-check that WSL is not just installed, but also enabled: go to the Start menu, search for `turn windows`, 
         and open "Turn Windows Features On/Off". Scroll down the list, and make sure that Windows Subsystem for Linux is enabled.
 
-## Installation
-
-Downloading the Docker Desktop installer
+2. Downloading the Docker Desktop installer
 
      1. First, check the Operating System and whether your PC's processor is of the "x64" or "ARM" variant.
      2. Hold the Window key down and press R. Then type `msinfo32` and press enter. If "System Type" doesn't mention "ARM", then it's "x64".
